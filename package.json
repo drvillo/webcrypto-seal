@@ -59,7 +59,7 @@
   "license": "MIT",
   "dependencies": {
     "@noble/hashes": "2.4.0",
-    "libsodium-wrappers": "0.8.4"
+    "libsodium-wrappers": "0.9.0"
   },
   "devDependencies": {
     "@types/node": "^26.5.1",
